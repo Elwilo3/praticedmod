@@ -1,0 +1,28 @@
+# Local game and mod loader
+/Get To Work/
+/BepInEx/
+/Context/
+/.decomp-temp/
+
+# Player settings and saves
+*.cfg
+*.bak
+*.log
+checkpoints-v2.json*
+customcheckpoints.txt
+
+# Build products and local dependencies
+bin/
+obj/
+*.pdb
+*.zip
+*.dll
+!/files/PracticeMod.dll
+
+# Editor and operating system files
+.vs/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
